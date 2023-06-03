@@ -3,28 +3,31 @@
 
 ![image](https://github.com/excel-azmin/SDLC/assets/92359442/9414db2b-efde-4a71-8de9-367ecae7cb22)
 
+***
+**ADVANTAGES**
 
+> 1. Early Detection and Correction of Defects 
 
+> 2. Clear and Well-Defined Requirements 
 
+> 3. Structured and Methodical Approach 
 
+> 4. Ensures Adequate Testing Coverage 
 
-ADVANTAGES | 
+> 5. Emphasizes Verification and Validation 
+***
 
-1. Early Detection and Correction of Defects 
+**DISADVANTAGES**
 
-2. Clear and Well-Defined Requirements 
+> 1. High Upfront Planning and Documentation
 
-3. Structured and Methodical Approach 
- 3. Time-Consuming and Costly
-4. Ensures Adequate Testing Coverage 
-4. May Not Be Suitable for Agile Development
-5. Emphasizes Verification and Validation 
-5. Limited Stakeholder Involvement
+> 2. Limited Flexibility and Adaptability
 
+> 3. Time-Consuming and Costly
 
-DISADVANTAGES
+> 4. May Not Be Suitable for Agile Development
 
- 1. High Upfront Planning and Documentation
-
+> 5. Limited Stakeholder Involvement
+***
 
 ![image](https://github.com/excel-azmin/SDLC/assets/92359442/7d8b44a5-af12-47ca-af38-7af102d0fbfa)
