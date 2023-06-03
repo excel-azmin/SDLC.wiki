@@ -25,7 +25,7 @@
 > * Developers
 ***
 
-**Testing **
+**Testing**
 > * QA
 ***
 
