@@ -17,6 +17,8 @@
 
 > * Team empowerment and motivation: Agile encourages self-organizing, cross-functional teams. Team members have greater autonomy and responsibility, which fosters collaboration, creativity, and innovation. This approach increases job satisfaction and motivation among team members.
 
+***
+
 **Disadvantages of Agile in SDLC:**
 
 > 1. Uncertain project scope: The flexible nature of Agile can be challenging when it comes to defining and managing the project scope. Frequent changes in requirements can make it difficult to estimate project timelines, costs, and resource allocation accurately. This can be a concern for projects with fixed budgets and strict deadlines.
